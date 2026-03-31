@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Society Cafe | Hiring</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf7f2" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="topbar">
+  <span class="careers-title">Careers</span>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <h1>We're Hiring</h1>
+      <p>
+        Barista and Caf&eacute; Manager<br>
+        inside a Sports Arena
+      </p>
+      <a href="#apply" class="hero-btn">Apply Now</a>
+    </div>
+
+    <div class="hero-brand">
+      <img src="logo.png" alt="Society Cafe Logo" class="hero-logo" />
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+  <h2>About us</h2>
+  <p>
+    Society Cafe operates within The Athletic Society, one of Hyderabad's largest sports arenas,
+     offering services for visitors, students, athletes, parents, and coaches.
+  </p>
+</section>
+
+<!-- ROLES -->
+<section class="section muted">
+  <h2>Open Positions</h2>
+
+  <div class="roles">
+    <div class="role-card">
+      <h3>Barista</h3>
+      <p>
+        Responsible for beverage preparation, equipment handling,
+        cleanliness, and calm customer service.
+      </p>
+    </div>
+
+    <div class="role-card">
+      <h3>Caf&eacute; Manager</h3>
+      <p>
+        Responsible for daily operations, inventory,
+        staff coordination, and service standards.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- APPLY -->
+<section class="section muted" id="apply">
+  <h2>Apply Now</h2>
+
+  <form id="applyForm" class="form">
+    <input type="text" name="name" placeholder="Full Name" required />
+    <input type="tel" name="phone" placeholder="Phone Number" required />
+    <input type="email" name="email" placeholder="Email Address" />
+
+    <select name="role" required>
+      <option value="">Applying For</option>
+      <option>Barista</option>
+      <option>Caf&eacute; Manager</option>
+    </select>
+
+    <textarea name="about" placeholder="Tell us about yourself and your experience" rows="4" required></textarea>
+
+    <label class="file-label">
+      Upload Resume (Required)
+      <input type="file" name="resume" required />
+    </label>
+
+    <button type="submit">Submit Application</button>
+  </form>
+
+  <p id="status"></p>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer footer-split">
+  <div class="footer-image">
+    <img src="outdoor.png" alt="Society Cafe" />
+  </div>
+
+  <div class="footer-info">
+    <p><strong>Contact:</strong> +91 9989067930</p>
+    <p><strong>Address:</strong> 786, Himayath Nagar, Gandipet 'X' Road, Moinabad Mandal, Hyderabad, Telangana 500075</p>
+    <p><strong>Hours:</strong> Mon&ndash;Sat | 11:00 AM &ndash; 10:00 PM</p>
+  </div>
+
+  <div class="admin-link">
+    <a href="./admin.html" aria-label="Admin">&rarr;</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

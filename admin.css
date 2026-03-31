@@ -1,0 +1,331 @@
+/* ===============================
+   ADMIN PAGE — WARM THEME
+================================ */
+
+body {
+  background: #faf7f2;
+  color: #1f1f1f;
+}
+
+/* ===============================
+   SECTION OVERRIDES
+================================ */
+.section {
+  max-width: 1140px;
+  padding: 48px 24px;
+}
+
+.muted {
+  background: transparent;
+  border-radius: 0;
+}
+
+/* ===============================
+   UNLOCK SECTION
+================================ */
+.unlock-wrapper {
+  max-width: 400px;
+  margin: 60px auto 40px;
+  text-align: center;
+}
+
+.unlock-wrapper h2 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: #1f1f1f;
+}
+
+.unlock-wrapper input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #d2c9bf;
+  font-size: 15px;
+  font-family: inherit;
+  margin-bottom: 14px;
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.unlock-wrapper input:focus {
+  outline: none;
+  border-color: #8b6b4d;
+  box-shadow: 0 0 0 3px rgba(139, 107, 77, 0.1);
+}
+
+.unlock-wrapper button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 999px;
+  border: none;
+  background: #1f1f1f;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.unlock-wrapper button:hover {
+  background: #000;
+  transform: translateY(-1px);
+}
+
+/* ===============================
+   DATA HEADER & EXPORT BAR
+================================ */
+.data-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.data-header h2 {
+  margin-bottom: 0;
+}
+
+.export-bar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.export-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1.5px solid #d2c9bf;
+  background: #fff;
+  color: #1f1f1f;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  width: auto;
+}
+
+.export-btn:hover {
+  background: #efeae4;
+  border-color: #b8ad9e;
+  transform: translateY(-1px);
+}
+
+.export-btn svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ===============================
+   TABLE CONTAINER
+================================ */
+.table-wrapper {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ===============================
+   TABLE
+================================ */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 860px;
+  font-size: 14px;
+}
+
+.admin-table thead th {
+  background: #f5f1ec;
+  color: #1f1f1f;
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e8e2da;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.admin-table tbody td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #f0ece6;
+  vertical-align: top;
+  color: #333;
+}
+
+.admin-table tbody tr:hover {
+  background: #faf7f2;
+}
+
+.admin-table td:nth-child(4) {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.admin-table td:nth-child(5) {
+  max-width: 300px;
+  white-space: normal;
+  line-height: 1.55;
+  color: #555;
+}
+
+.admin-table a {
+  color: #8b6b4d;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.admin-table a:hover {
+  color: #6b4f35;
+  text-decoration: underline;
+}
+
+.admin-table td:last-child {
+  white-space: nowrap;
+}
+
+/* ===============================
+   EMPTY STATE
+================================ */
+.empty-state {
+  text-align: center;
+  padding: 48px 24px;
+  color: #999;
+  font-size: 15px;
+}
+
+/* ===============================
+   MOBILE — STACKED CARDS
+================================ */
+@media (max-width: 768px) {
+  .section {
+    padding: 32px 16px;
+  }
+
+  .unlock-wrapper {
+    margin: 40px auto 20px;
+  }
+
+  .data-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .export-bar {
+    width: 100%;
+  }
+
+  .export-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 10px 14px;
+  }
+
+  .table-wrapper {
+    box-shadow: none;
+    background: transparent;
+    border-radius: 0;
+  }
+
+  .admin-table {
+    font-size: 14px;
+    min-width: 100%;
+  }
+
+  .admin-table thead {
+    display: none;
+  }
+
+  .admin-table,
+  .admin-table tbody,
+  .admin-table tr,
+  .admin-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .admin-table tr {
+    background: #fff;
+    margin-bottom: 14px;
+    border-radius: 16px;
+    padding: 16px 0 8px;
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.05);
+    border-bottom: none;
+  }
+
+  .admin-table td {
+    padding: 8px 18px;
+    border: none;
+  }
+
+  .admin-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #999;
+    margin-bottom: 3px;
+  }
+
+  .admin-table td:first-child {
+    font-weight: 600;
+    font-size: 16px;
+    color: #1f1f1f;
+    padding-top: 14px;
+  }
+
+  .admin-table td[data-label="About"] {
+    line-height: 1.55;
+    color: #555;
+  }
+
+  .admin-table td a {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 6px 14px;
+    background: #f5f1ec;
+    border-radius: 999px;
+    font-size: 13px;
+    color: #8b6b4d;
+  }
+
+  .admin-table td a:hover {
+    background: #efeae4;
+    text-decoration: none;
+  }
+}
+
+/* ===============================
+   SMALL MOBILE
+================================ */
+@media (max-width: 400px) {
+  .section {
+    padding: 24px 12px;
+  }
+
+  .export-btn {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .admin-table td {
+    padding: 6px 14px;
+  }
+}

@@ -1,0 +1,483 @@
+/* ===============================
+   BASE
+================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #faf7f2;
+  color: #1f1f1f;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===============================
+   TOP BAR
+================================ */
+.topbar {
+  padding: 24px 20px;
+  text-align: center;
+  background: #faf7f2;
+}
+
+.careers-title {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #1f1f1f;
+  text-decoration: none;
+  border-bottom: 1.5px solid rgba(31, 31, 31, 0.35);
+  padding-bottom: 2px;
+}
+
+/* ===============================
+   HERO
+================================ */
+.hero {
+  background: #faf7f2;
+  padding: 100px 24px 120px;
+}
+
+.hero-grid {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-text h1 {
+  font-size: clamp(40px, 5vw, 56px);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  color: #1f1f1f;
+  letter-spacing: -0.5px;
+}
+
+.hero-text p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: #555;
+  max-width: 400px;
+}
+
+.hero-btn {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 14px 36px;
+  border-radius: 999px;
+  background: #1f1f1f;
+  color: #fff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  background: #000;
+}
+
+.hero-brand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-logo {
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+  opacity: 0.95;
+}
+
+/* ===============================
+   SECTIONS
+================================ */
+.section {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 72px 24px;
+}
+
+.section h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  letter-spacing: -0.3px;
+  color: #1f1f1f;
+}
+
+.section p {
+  max-width: 640px;
+  color: #444;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.muted {
+  background: #efeae4;
+  border-radius: 24px;
+  margin-left: 24px;
+  margin-right: 24px;
+  max-width: none;
+}
+
+.muted > * {
+  max-width: 960px;
+}
+
+/* ===============================
+   ROLES
+================================ */
+.roles {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 28px;
+}
+
+.role-card {
+  background: #fff;
+  padding: 28px 32px;
+  border-radius: 18px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.role-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.role-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #1f1f1f;
+}
+
+.role-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ===============================
+   FORM
+================================ */
+.form {
+  max-width: 480px;
+  margin-top: 28px;
+}
+
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1.5px solid #d2c9bf;
+  font-size: 15px;
+  font-family: inherit;
+  color: #1f1f1f;
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.form select {
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%23666' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+}
+
+.form input:focus,
+.form textarea:focus,
+.form select:focus {
+  outline: none;
+  border-color: #8b6b4d;
+  box-shadow: 0 0 0 3px rgba(139, 107, 77, 0.1);
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color: #999;
+}
+
+.file-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 14px;
+}
+
+.file-label input[type="file"] {
+  margin-top: 6px;
+  border: none;
+  padding: 0;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 999px;
+  border: none;
+  background: #1f1f1f;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background: #000;
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+#status {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.footer-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  padding: 64px 24px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.footer-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 18px;
+  object-fit: cover;
+  opacity: 0.95;
+}
+
+.footer-info {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.footer-info p {
+  margin-bottom: 10px;
+  max-width: none;
+}
+
+.footer-info strong {
+  color: #1f1f1f;
+  font-weight: 600;
+}
+
+/* ===============================
+   ADMIN LINK
+================================ */
+.admin-link {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  z-index: 9999;
+}
+
+.admin-link a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: rgba(0, 0, 0, 0.4);
+  font-size: 16px;
+  transition: background 0.2s ease;
+}
+
+.admin-link a:hover {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+/* ===============================
+   ANIMATIONS
+================================ */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===============================
+   TABLET (769px - 1024px)
+================================ */
+@media (min-width: 769px) {
+  .roles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===============================
+   MOBILE (max-width: 768px)
+================================ */
+@media (max-width: 768px) {
+  .topbar {
+    padding: 20px 16px;
+  }
+
+  .careers-title {
+    font-size: 12px;
+    letter-spacing: 3px;
+  }
+
+  .hero {
+    padding: 64px 20px 80px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: left;
+  }
+
+  .hero-text h1 {
+    font-size: 36px;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+  }
+
+  .hero-brand {
+    justify-content: flex-start;
+  }
+
+  .hero-logo {
+    width: 200px;
+  }
+
+  .section {
+    padding: 56px 20px;
+  }
+
+  .section h2 {
+    font-size: 24px;
+  }
+
+  .muted {
+    margin-left: 12px;
+    margin-right: 12px;
+    border-radius: 20px;
+  }
+
+  .role-card {
+    padding: 24px;
+  }
+
+  .form {
+    max-width: 100%;
+  }
+
+  .footer-split {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 48px 20px;
+    text-align: center;
+  }
+
+  .footer-image img {
+    margin: 0 auto;
+    max-width: 360px;
+  }
+
+  .footer-info {
+    font-size: 14px;
+  }
+}
+
+/* ===============================
+   SMALL MOBILE (max-width: 400px)
+================================ */
+@media (max-width: 400px) {
+  .hero {
+    padding: 48px 16px 64px;
+  }
+
+  .hero-text h1 {
+    font-size: 30px;
+  }
+
+  .hero-btn {
+    padding: 12px 28px;
+    font-size: 14px;
+  }
+
+  .section {
+    padding: 44px 16px;
+  }
+
+  .muted {
+    margin-left: 8px;
+    margin-right: 8px;
+    border-radius: 16px;
+  }
+}
